@@ -8,5 +8,3 @@ router.get('/', (req, res) => {
 res.json({ modul: 'Katalog Buku', total: daftarBuku.length, data: daftarBuku }); 
 }); 
 module.exports = router;
-const bukuRoutes = require('./routes/bukuRoutes'); 
-app.use('/api/buku', bukuRoutes);
