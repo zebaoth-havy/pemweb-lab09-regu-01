@@ -1,0 +1,25 @@
+{
+  "name": "pemweb-lab09-regu-01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zebaoth-havy/pemweb-lab09-regu-01.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/zebaoth-havy/pemweb-lab09-regu-01/issues"
+  },
+  "homepage": "https://github.com/zebaoth-havy/pemweb-lab09-regu-01#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
